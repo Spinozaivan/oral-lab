@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="口语练习">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#1b2b38">
+<title>口语练习工作站</title>
+<meta name="description" content="40 秒一段，练到能脱口而出">
+<script>
+  /* 本地开发：给静态资源加时间戳，避免改了文件浏览器还拿旧缓存 */
+  document.write('<link rel="stylesheet" href="styles.css?v=' + Date.now() + '">');
+</script>
+</head>
+<body>
+<div id="app" class="app"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script>
+  var _v = Date.now();
+  document.write('<script src="data.js?v=' + _v + '"><\/script>');
+  document.write('<script src="detail.js?v=' + _v + '"><\/script>');
+  document.write('<script src="vocab.js?v=' + _v + '"><\/script>');
+  document.write('<script src="app.js?v=' + _v + '"><\/script>');
+</script>
+</body>
+</html>
